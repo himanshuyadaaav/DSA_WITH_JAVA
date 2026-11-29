@@ -91,6 +91,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2076-process-restricted-friend-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -130,6 +131,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2076-process-restricted-friend-requests) |
 ## Counting
 |  |
 | ------- |
