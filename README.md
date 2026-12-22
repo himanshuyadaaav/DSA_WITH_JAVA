@@ -50,6 +50,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3934-smallest-unique-subarray) |
 ## Dynamic Programming
 |  |
@@ -93,6 +94,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -165,6 +167,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Breadth-First Search
@@ -184,6 +187,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -201,6 +205,7 @@
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3946-maximum-number-of-items-from-sale-i) |
