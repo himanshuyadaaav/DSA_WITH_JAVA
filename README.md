@@ -30,6 +30,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -67,6 +68,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -76,6 +78,7 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
@@ -143,6 +146,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -335,6 +339,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -363,4 +368,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/himanshuyadaaav/DSA_WITH_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
